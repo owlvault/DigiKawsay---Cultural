@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pgvector
+neo4j
+langchain
+langchain-google-genai
+google-generativeai
+python-dotenv
+pydantic
+python-multipart

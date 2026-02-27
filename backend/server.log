@@ -1,0 +1,259 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\ccarvajalino\\OneDrive - CRA\\Aplicaciones\\DigiKawsay - Cultural\\backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [24432] using StatReload
+C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\app\services\nlp_service.py:3: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\langchain_core\_api\deprecation.py:25: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.fields import FieldInfo as FieldInfoV1
+INFO:     Started server process [20228]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Consent recorded for user 2d7332b65e52a04e5a523d829fe8f201de0251bac35b90d7bd76fd637083dee5: Level=Anónimo at Phase=Provocación
+Error generando embedding: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+INFO:     127.0.0.1:63745 - "POST /api/v1/aportes/ingest HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1815, in _execute_context
+    context = constructor(
+        dialect, self, conn, execution_options, *args, **kw
+    )
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 1530, in _init_compiled
+    flattened_processors[key](compiled_params[key])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\pgvector\sqlalchemy\vector.py", line 21, in process
+    return Vector._to_db(value, self.dim)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\pgvector\vector.py", line 57, in _to_db
+    raise ValueError('expected %d dimensions, not %d' % (dim, value.dimensions()))
+ValueError: expected 768 dimensions, not 0
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\fastapi\applications.py", line 1160, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\middleware\cors.py", line 87, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\fastapi\routing.py", line 119, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\fastapi\routing.py", line 105, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\fastapi\routing.py", line 431, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\fastapi\routing.py", line 313, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\app\main.py", line 86, in create_aporte
+    db.commit()
+    ~~~~~~~~~^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 121, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1821, in _execute_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str(statement), parameters, None, None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1815, in _execute_context
+    context = constructor(
+        dialect, self, conn, execution_options, *args, **kw
+    )
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 1530, in _init_compiled
+    flattened_processors[key](compiled_params[key])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\pgvector\sqlalchemy\vector.py", line 21, in process
+    return Vector._to_db(value, self.dim)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\pgvector\vector.py", line 57, in _to_db
+    raise ValueError('expected %d dimensions, not %d' % (dim, value.dimensions()))
+sqlalchemy.exc.StatementError: (builtins.ValueError) expected 768 dimensions, not 0
+[SQL: INSERT INTO aportes (user_pseudonym, content_text, content_audio_url, privacy_level, auto_evaluacion, sentiment, rationality, vector_embedding, ada_state_id, created_at, deleted_at) VALUES (%(user_pseudonym)s, %(content_text)s, %(content_audio_url)s, %(privacy_level)s, %(auto_evaluacion)s, %(sentiment)s, %(rationality)s, %(vector_embedding)s, %(ada_state_id)s, %(created_at)s, %(deleted_at)s) RETURNING aportes.id]
+[parameters: [{'vector_embedding': [], 'privacy_level': 'Anónimo', 'user_pseudonym': '2d7332b65e52a04e5a523d829fe8f201de0251bac35b90d7bd76fd637083dee5', 'ada_state_ ... (9 characters truncated) ... content_text': 'El rio', 'sentiment': 'Neutral', 'rationality': 'tradicional', 'auto_evaluacion': None, 'deleted_at': None, 'content_audio_url': None}]]
+WARNING:  StatReload detected changes in 'app\main.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20228]
+C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\app\services\nlp_service.py:3: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\langchain_core\_api\deprecation.py:25: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.fields import FieldInfo as FieldInfoV1
+INFO:     Started server process [36932]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Consent recorded for user 2d7332b65e52a04e5a523d829fe8f201de0251bac35b90d7bd76fd637083dee5: Level=Anónimo at Phase=Provocación
+Error generando embedding: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/embedding-001 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+INFO:     127.0.0.1:58006 - "POST /api/v1/aportes/ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55185 - "OPTIONS /api/v1/aportes/ingest HTTP/1.1" 200 OK
+Consent recorded for user 2d7332b65e52a04e5a523d829fe8f201de0251bac35b90d7bd76fd637083dee5: Level=Anónimo at Phase=Provocación
+Error generando embedding: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/embedding-001 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+INFO:     127.0.0.1:55185 - "POST /api/v1/aportes/ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63561 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65138 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59377 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51212 - "GET /api/v1/aportes/graph?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53794 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+Consent recorded for user 2d7332b65e52a04e5a523d829fe8f201de0251bac35b90d7bd76fd637083dee5: Level=Anónimo at Phase=Provocación
+Error generando embedding: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/embedding-001 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+INFO:     127.0.0.1:52908 - "POST /api/v1/aportes/ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50991 - "GET /api/v1/aportes/graph?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63086 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56507 - "GET /api/v1/aportes/graph?limit=15 HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'app\db\neo4j_models.py'. Reloading...
+ INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [36932]
+C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\app\services\nlp_service.py:3: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+C:\Users\ccarvajalino\OneDrive - CRA\Aplicaciones\DigiKawsay - Cultural\backend\venv\Lib\site-packages\langchain_core\_api\deprecation.py:25: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.fields import FieldInfo as FieldInfoV1
+INFO:     Started server process [5292]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57287 - "GET /api/v1/aportes/graph?limit=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63765 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63765 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64757 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55489 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54242 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54158 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55734 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49317 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54377 - "GET /api/v1/aportes/graph HTTP/1.1" 200 OK
